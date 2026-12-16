@@ -1,0 +1,78 @@
+# Outcome counts of the four-step carbon build of Cowie et al. (CBN Nano Technologies), the source of the step yields
+# p in the paper (A Verification Budget). Read from the v1 PDF on 2026-11-05: the count in each category from the
+# bar labels of Figure 5I-L (page 6), checked against the text of pages 6 and 7, quoted below from the PDF's text
+# layer (subscript spacing removed: "IR-C 2" is written IR-C2).
+# scripts/verification_budget.py reads this file; tests/test_verification_budget.py checks it.
+
+source:
+  citation: 'M. Cowie et al., "Atomically precise mechanosynthesis of carbon structures on hydrogenated Si(100) by
+    inverted-mode STM", arXiv:2605.27250v1 (26 May 2026), CBN Nano Technologies'
+  url: https://arxiv.org/abs/2605.27250v1
+  intervals: 'Figure 5 caption (page 6): "error bars indicate 95% confidence intervals computed using the Wilson
+    score."'
+
+# Figure 5's legend. Every interaction of a step is in exactly one category.
+categories:
+  desired: Desired C2 donation product
+  undesired_c2: Undesired C2 donation product
+  h_abstraction: Nearby H abstraction
+  other: Other outcomes
+
+# Each step starts from its required precursor (Figure 5 caption).
+steps:
+  - step: IR-C2
+    built_from: IR-DB pair
+    counts: {desired: 184, undesired_c2: 0, h_abstraction: 7, other: 6}
+    counts_source: Figure 5I, bar labels (page 6)
+    reported: {yield_percent: 93, ci_percent: [89, 96]}
+    reported_source: 'page 6: "93% for IR-C2 (184/197, 95% confidence interval 89-96%)"'
+  - step: 2IR-C2
+    built_from: IR-C2 next to an IR-DB pair
+    counts: {desired: 71, undesired_c2: 0, h_abstraction: 1, other: 1}
+    counts_source: Figure 5J, bar labels (page 6)
+    reported: {yield_percent: 97, ci_percent: [91, 99]}
+    reported_source: 'page 6: "97% for 2IR-C2 (71/73, 95% confidence interval 91-99%)"'
+  - step: IR-C2/C4
+    built_from: 2IR-C2
+    counts: {desired: 45, undesired_c2: 0, h_abstraction: 1, other: 3}
+    counts_source: Figure 5K, bar labels (page 6)
+    reported: {yield_percent: 92, ci_percent: [81, 97]}
+    reported_source: 'page 6: "92% for IR-C2/C4 (45/49, 95% confidence interval 81-97%)"'
+  - step: 2IR-C4
+    built_from: IR-C2/C4
+    counts: {desired: 27, undesired_c2: 4, h_abstraction: 0, other: 1}
+    counts_source: Figure 5L, bar labels (page 6)
+    reported: {yield_percent: 84, ci_percent: [68, 93]}
+    reported_source: 'page 6: "84% for 2IR-C4 (27/32, 95% confidence interval 68-93%)"'
+
+# What the text states about all 351 interactions of Figure 5 (197 + 73 + 49 + 32).
+across_all_steps:
+  interactions: 351
+  outcomes:
+    - outcome: h_abstraction
+      count: 9
+      reported: {percent: 3, ci_percent: [1, 5]}
+      source: 'page 6: "This H-abstraction pathway was observed in nine out of the 351 total interactions shown in
+        Fig. 5, making it one of the most common off-target outcomes (3%, 95% confidence interval, 1-5%)."'
+      figure_category: h_abstraction
+    - outcome: si_atom_abstraction
+      count: 1
+      reported: {percent: 0.3, ci_percent: [0.05, 2]}
+      source: 'page 7: "abstraction of a Si atom from the build site is almost never observed, and is believed to
+        account for only one out of the 351 total interactions in Fig. 5 (0.3%, 95% confidence interval, 0.05-2%)."'
+      figure_category: null
+      note: 'Not a category of Figure 5. Its four categories already account for all 351 interactions, so this one
+        is counted inside one of them; the paper does not say which. Inferred (ours), by elimination: "Other
+        outcomes" (no C2 is donated and no H is abstracted). Not a separate category when outcomes are modelled.'
+    - outcome: other
+      count: 11
+      reported: {percent: 3, ci_percent: [2, 6]}
+      source: 'page 7: "All other off-target outcomes were isolated, unrepeated features without an identifiable
+        pathway, collectively accounting for 3% of interaction outcomes (11 out of 351; 95% confidence interval,
+        2-6%)."'
+      figure_category: other
+    - outcome: undesired_c2
+      count: null  # the text gives no count; Figure 5L gives 4, all at the last step
+      source: 'page 7: "A single reproducible off-target C2 donation product is observed during attempts to form
+        2IR-C4 (see Supplementary Materials)."'
+      figure_category: undesired_c2

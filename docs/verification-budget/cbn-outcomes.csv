@@ -1,0 +1,6 @@
+step,attempts,desired,undesired_c2,h_abstraction,other
+IR-C2,197,184,0,7,6
+2IR-C2,73,71,0,1,1
+IR-C2/C4,49,45,0,1,3
+2IR-C4,32,27,4,0,1
+all steps,351,327,4,9,11

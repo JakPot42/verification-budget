@@ -1,0 +1,11 @@
+quantity,value
+product_of_reported_yields,0.69714288
+product_from_counts,0.7039102756
+beta_posterior_low,0.5312540769
+beta_posterior_median,0.6658766878
+beta_posterior_high,0.7781712781
+confidence,0.95
+prior,"Beta(1, 1)"
+monte_carlo_draws,1000000
+monte_carlo_seed,12345
+generator,"numpy.random.RandomState (legacy, fixed stream)"

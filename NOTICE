@@ -1,0 +1,8 @@
+verification-budget
+Copyright 2026 Jak Potvin
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The data files hold counts read from published work, each with its source:
+data/cbn_build_outcomes.yaml from Cowie et al., arXiv:2605.27250 (2026), and
+data/krull_deepspm_counts.yaml from Krull et al., Communications Physics 3, 54 (2020).

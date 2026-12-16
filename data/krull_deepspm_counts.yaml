@@ -1,0 +1,18 @@
+# Counts from Krull et al.'s autonomous scanning probe run, read as proxy rates for the two-state tip model's tip
+# check (q, w), reconditioning (c) and aging (a): Section IV.G and Table V of the paper. Source: A. Krull, P. Hirsch,
+# C. Rother, A. Schiffrin and C. Krull, "Artificial-intelligence-driven scanning probe microscopy", Communications
+# Physics 3, 54 (2020), https://doi.org/10.1038/s42005-020-0317-3, and its Supplementary Information.
+source: "Krull et al., Commun. Phys. 3, 54 (2020)"
+classifier_test:  # Supplementary Table 2: the image classifier on hand-labelled test images
+  bad_probe_flagged: 1419    # bad probe, classified bad
+  bad_probe_total: 1478      # 1,419 + 59
+  good_probe_flagged: 61     # good probe, classified bad
+  good_probe_total: 459      # 398 + 61
+autonomous_run:  # Supplementary Table 3 and main text
+  hours: 86
+  images_recorded: 16002
+  conditioning_episodes: 117
+  necessary_episodes: 100    # judged necessary on inspection of the episode images
+  conditioning_actions: 562
+  mean_actions_per_episode: 4.93   # printed in the main text
+  episodes_ending_good: 114        # derived, not printed: 562 / 4.93 = 114.0

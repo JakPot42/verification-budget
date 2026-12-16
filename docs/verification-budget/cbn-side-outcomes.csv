@@ -1,0 +1,4 @@
+outcome,count,interactions,percent_reported,ci_reported_percent,wilson_low,wilson_high,figure_category
+h_abstraction,9,351,3,1-5%,0.01354732073,0.04800540452,h_abstraction
+si_atom_abstraction,1,351,0.3,0.05-2%,0.0005030961162,0.01595906938,
+other,11,351,3,2-6%,0.0175876724,0.05523769279,other
