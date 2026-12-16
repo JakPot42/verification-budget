@@ -3,6 +3,7 @@ message: "If you use this code, please cite the paper."
 title: "verification-budget: code for A Verification Budget"
 version: 1.0.0
 date-released: 2026-12-16
+doi: 10.5281/zenodo.25271247
 license: Apache-2.0
 repository-code: "https://github.com/JakPot42/verification-budget"
 authors:
@@ -17,4 +18,5 @@ preferred-citation:
       given-names: Jak
       orcid: "https://orcid.org/0009-0000-1700-0435"
   year: 2026
+  doi: 10.5281/zenodo.25271360
   notes: "Working paper, version 1, December 2026. Not peer reviewed."

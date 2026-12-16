@@ -3,6 +3,10 @@
 Code and data for **A Verification Budget** (Jak Potvin, working paper, version 1, December 2026), which asks how
 good per-step inspection and repair must be for an atom-by-atom build of N steps to reach a target yield.
 
+Paper: [doi:10.5281/zenodo.25271360](https://doi.org/10.5281/zenodo.25271360). This code, archived on Zenodo:
+[doi:10.5281/zenodo.25271246](https://doi.org/10.5281/zenodo.25271246) (all versions; v1.0.0 is
+[10.5281/zenodo.25271247](https://doi.org/10.5281/zenodo.25271247)).
+
 Every number the paper computes in its results section (Section IV) comes from the three scripts here, and the
 tests check that it does. Numbers it cites from other papers are cited there, not computed.
 
