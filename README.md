@@ -41,8 +41,9 @@ python scripts/table_v.py --check         # each script: exit 1 if a committed t
 - `data/krull_deepspm_counts.yaml`: classifier and run counts from A. Krull et al., "Artificial-intelligence-driven
   scanning probe microscopy", Communications Physics 3, 54 (2020), and its Supplementary Information.
 
-The measured parameters behind the paper's Table I will also be released in mechdb, an open dataset of
-mechanosynthesis outcome counts; this README will link it once it is public.
+The measured parameters behind the paper's Table I are also in mechdb, an open dataset of mechanosynthesis outcome
+counts in which every number carries its source: https://github.com/JakPot42/mechdb (version 0.0.1, a data preview,
+archived as doi:10.5281/zenodo.25309140).
 
 Every parameter of the two-state model other than the Table V proxy rates is illustrative: no source gives them for
 mechanosynthesis, and every table says so.
